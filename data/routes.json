@@ -1,0 +1,58 @@
+{
+  "note": "DEMO ONLY. Routes follow UEFA's Women's EURO 2025 accessibility guidance, drawn as simplified lines. Positions are approximate and must be checked on a real map. Not live navigation.",
+  "venues": {
+    "Basel, St. Jakob-Park": {
+      "center": [7.606, 47.546], "zoom": 13.4,
+      "legs": [
+        {"label": "Tram 14 towards Pratteln, Barfüsserplatz to Basel, St. Jakob (about 15 min)", "status": "recommended", "source": "BASEL-ARRIVE",
+         "path": [[7.5891, 47.5549], [7.5928, 47.5532], [7.5957, 47.5510], [7.6010, 47.5480], [7.6080, 47.5445], [7.6140, 47.5420], [7.6198, 47.5397]]},
+        {"label": "Short walk from the tram stop to the stadium", "status": "walk", "source": "BASEL-ARRIVE",
+         "path": [[7.6198, 47.5397], [7.6202, 47.5414]]},
+        {"label": "Matchday shuttle trains: NOT wheelchair accessible", "status": "avoid", "source": "BASEL-ARRIVE",
+         "path": [[7.5897, 47.5476], [7.5990, 47.5462], [7.6080, 47.5440], [7.6170, 47.5425], [7.6240, 47.5419]]}
+      ],
+      "points": [
+        {"name": "Fan Zone Barfüsserplatz (start)", "lonlat": [7.5891, 47.5549], "kind": "start"},
+        {"name": "Basel SBB station", "lonlat": [7.5897, 47.5476], "kind": "info"},
+        {"name": "Tram stop: Basel, St. Jakob", "lonlat": [7.6198, 47.5397], "kind": "stop"},
+        {"name": "St. Jakob-Park: accessible entrances C and G", "lonlat": [7.6202, 47.5414], "kind": "stadium"},
+        {"name": "Taxi drop-off: St. Jakobskirche", "lonlat": [7.6168, 47.5392], "kind": "info"}
+      ]
+    },
+    "Bern, Stadion Wankdorf": {
+      "center": [7.452, 46.956], "zoom": 13.4,
+      "legs": [
+        {"label": "Bus 20 from Bern station (stop E) to Wyler (15 to 20 min)", "status": "recommended", "source": "BERN-ARRIVE",
+         "path": [[7.4390, 46.9488], [7.4440, 46.9530], [7.4470, 46.9570], [7.4510, 46.9605]]},
+        {"label": "Walk from Wyler to the stadium", "status": "walk", "source": "BERN-ARRIVE",
+         "path": [[7.4510, 46.9605], [7.4580, 46.9620], [7.4647, 46.9632]]},
+        {"label": "Bus 9A from Bern station (stop G) to Guisanplatz Expo (15 to 20 min)", "status": "recommended", "source": "BERN-ARRIVE",
+         "path": [[7.4395, 46.9485], [7.4465, 46.9500], [7.4527, 46.9531], [7.4555, 46.9575], [7.4664, 46.9592]]},
+        {"label": "Walk from Guisanplatz Expo to the stadium", "status": "walk", "source": "BERN-ARRIVE",
+         "path": [[7.4664, 46.9592], [7.4650, 46.9620]]},
+        {"label": "Extra matchday trains to Wankdorf: accessibility NOT guaranteed (use the regular low-floor S-Bahn)", "status": "avoid", "source": "BERN-ARRIVE",
+         "path": [[7.4385, 46.9495], [7.4480, 46.9560], [7.4580, 46.9640], [7.4660, 46.9675]]}
+      ],
+      "points": [
+        {"name": "Bern main station (start)", "lonlat": [7.4390, 46.9488], "kind": "start"},
+        {"name": "Bus stop: Wyler", "lonlat": [7.4510, 46.9605], "kind": "stop"},
+        {"name": "Bus stop: Guisanplatz Expo (also taxi drop-off)", "lonlat": [7.4664, 46.9592], "kind": "stop"},
+        {"name": "Stadion Wankdorf", "lonlat": [7.4647, 46.9632], "kind": "stadium"}
+      ]
+    },
+    "Sion, Stade de Tourbillon": {
+      "center": [7.368, 46.230], "zoom": 14.2,
+      "legs": [
+        {"label": "Bus 12 from Sion, Gare Sud to Pâquerettes (5 to 10 min, fully accessible buses)", "status": "recommended", "source": "SION-ARRIVE",
+         "path": [[7.3590, 46.2265], [7.3640, 46.2272], [7.3700, 46.2288]]},
+        {"label": "Walk about 900 m from Pâquerettes to the stadium (north gate C1-7 is accessible)", "status": "walk", "source": "SION-ARRIVE",
+         "path": [[7.3700, 46.2288], [7.3730, 46.2310], [7.3765, 46.2335]]}
+      ],
+      "points": [
+        {"name": "Sion, Gare Sud (start)", "lonlat": [7.3590, 46.2265], "kind": "start"},
+        {"name": "Bus stop: Pâquerettes (also taxi drop-off)", "lonlat": [7.3700, 46.2288], "kind": "stop"},
+        {"name": "Stade de Tourbillon: north gate C1-7", "lonlat": [7.3765, 46.2335], "kind": "stadium"}
+      ]
+    }
+  }
+}

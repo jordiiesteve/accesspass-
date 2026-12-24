@@ -1,0 +1,106 @@
+{
+ "event": "UEFA Women's EURO 2025, Switzerland (July 2025)",
+ "note": "Facts transcribed from UEFA's public event-guide accessibility pages, accessed 20 December 2026. Wording is paraphrased; always check the linked page. This is a closed, past event used only to test the prototype.",
+ "chunks": [
+  {
+   "id": "CH-TRAIN",
+   "venue": "All venues",
+   "topic": "Getting to Switzerland: trains",
+   "text": "On matchday, a match ticket is valid for a second-class return journey on public transport from any Swiss locality to the host city. Swiss public transport is generally accessible for people with limited mobility, with wheelchair-width doors and dedicated wheelchair spaces. Transfer assistance can be pre-booked at main train stations. Most trains have a wheelchair-accessible toilet. The SBB Inclusive app gives location information on long-distance trains and at Swiss stations for blind, partially sighted, deaf and hard-of-hearing passengers, and can display it or read it aloud.",
+   "url": "https://www.uefa.com/womenseuro/event-guide/bern/accessibility/"
+  },
+  {
+   "id": "CH-SBB",
+   "venue": "All venues",
+   "topic": "SBB accessibility contact centre",
+   "text": "SBB Accessibility Contact Center: from Switzerland call 0800 007 102 (free, every day from 05:00 to midnight); from abroad call +41 800 007 102. Use it to pre-book transfer assistance at stations.",
+   "url": "https://www.uefa.com/womenseuro/event-guide/bern/accessibility/"
+  },
+  {
+   "id": "CH-AIR",
+   "venue": "All venues",
+   "topic": "Airports",
+   "text": "Three commercial airports serve Switzerland: Geneva (GVA), Zurich (ZRH) and EuroAirport Basel-Mulhouse-Freiburg (BSL). Passengers who need extra assistance should tell their airline at least 48 hours before travelling.",
+   "url": "https://www.uefa.com/womenseuro/event-guide/basel/accessibility/"
+  },
+  {
+   "id": "CH-TICKETS",
+   "venue": "All venues",
+   "topic": "Accessibility tickets and companions",
+   "text": "All tickets are delivered through the UEFA Mobile Tickets app. There are two accessibility ticket types: Wheelchair User and Easy Access. A free companion ticket can be added during purchase. Use the entrance shown on your mobile ticket.",
+   "url": "https://www.uefa.com/womenseuro/event-guide/basel/accessibility/"
+  },
+  {
+   "id": "CH-MEDICAL",
+   "venue": "All venues",
+   "topic": "Medical equipment and assistance dogs",
+   "text": "To bring special medical equipment into the stadium, request an exemption from UEFA ticketing customer service at least 48 hours before the match. Fans with an assistance or service dog should contact UEFA ticketing customer service in advance; specific seating, including a dog-friendly area, is provided.",
+   "url": "https://www.uefa.com/womenseuro/event-guide/bern/accessibility/"
+  },
+  {
+   "id": "CH-ONSITE",
+   "venue": "All venues",
+   "topic": "Help inside the stadium",
+   "text": "Accessibility volunteers wear bibs with an accessibility icon and can help. A wheelchair push service is offered after security to guests with limited mobility who did not bring their own wheelchair; ask an accessibility volunteer near the entrance. A limited number of sensory bags with noise-cancelling headphones, fidget toys and verbal cue cards are available from accessibility volunteers and must be returned after the match. Accessible toilets are close to accessible seats, and the concession stands nearest accessible seating have priority lanes.",
+   "url": "https://www.uefa.com/womenseuro/event-guide/basel/accessibility/"
+  },
+  {
+   "id": "BERN-ARRIVE",
+   "venue": "Bern, Stadion Wankdorf",
+   "topic": "Getting to Stadion Wankdorf",
+   "text": "Arrive from 2 hours before kick-off. Extra trains cannot guarantee accessible travel to or from Bern Wankdorf station, so take a regular train to Bern main station, then the low-floor S-Bahn to Wankdorf, or a bus. Bus line 20 leaves Bern main station from stop E; get off at Wyler (15 to 20 minutes in total). Bus line 9A (tram replacement) leaves from stop G; get off at Guisanplatz Expo (15 to 20 minutes). Drive only with a confirmed parking pass from UEFA ticketing. Taxis are not recommended because of road closures; if a taxi is your only option, ask to be dropped at Guisanplatz.",
+   "url": "https://www.uefa.com/womenseuro/event-guide/bern/accessibility/"
+  },
+  {
+   "id": "BERN-STADIUM",
+   "venue": "Bern, Stadion Wankdorf",
+   "topic": "Inside Stadion Wankdorf",
+   "text": "At Stadion Wankdorf, lifts 73 and 77 are the accessible entrances. Audio-descriptive commentary is in German for all Bern matches, through the Women's EURO app: More, then Audio-descriptive commentary under At the event. Each match opens 15 minutes before kick-off and needs very little mobile data. A power bank no larger than your phone is allowed.",
+   "url": "https://www.uefa.com/womenseuro/event-guide/bern/accessibility/"
+  },
+  {
+   "id": "BERN-FANZONE",
+   "venue": "Bern, Stadion Wankdorf",
+   "topic": "Bern Fan Zone (Bundesplatz)",
+   "text": "Most Bern Fan Zone activities at Bundesplatz are accessible, and the big wheel has an accessible gondola. The surface is granite and stone. From Bern station, go via Schauplatzgasse; there is no lift from the station's lower ground floor to the ground floor. Alternatively, a lift at Bärenplatz reaches ground level, but you then cross tram tracks to reach the Fan Zone.",
+   "url": "https://www.uefa.com/womenseuro/event-guide/bern/accessibility/"
+  },
+  {
+   "id": "BASEL-ARRIVE",
+   "venue": "Basel, St. Jakob-Park",
+   "topic": "Getting to St. Jakob-Park",
+   "text": "Arrive from 2 hours before kick-off. The dedicated shuttle trains to St. Jakob-Park are NOT wheelchair accessible. Instead take tram line 14 towards Pratteln and get off at Basel, St. Jakob: about 15 minutes from Fan Zone Barfüsserplatz and about 25 minutes from Fan Zone Messeplatz. Taxis and ride-hailing are not recommended because of road closures; if you use one, the drop-off and pick-up point is St. Jakobskirche, St. Jakobs-Strasse 375. Drive only with a confirmed UEFA parking pass; pass holders receive an access route map.",
+   "url": "https://www.uefa.com/womenseuro/event-guide/basel/accessibility/"
+  },
+  {
+   "id": "BASEL-STADIUM",
+   "venue": "Basel, St. Jakob-Park",
+   "topic": "Inside St. Jakob-Park",
+   "text": "At St. Jakob-Park, entrances C and G are accessible; use the entrance shown on your mobile ticket. Audio-descriptive commentary is in German for all Basel matches, through the Women's EURO app (More, then Audio-descriptive commentary). It opens 15 minutes before kick-off; bring your own headphones and a power bank no larger than your phone.",
+   "url": "https://www.uefa.com/womenseuro/event-guide/basel/accessibility/"
+  },
+  {
+   "id": "BASEL-FANZONE",
+   "venue": "Basel, St. Jakob-Park",
+   "topic": "Basel Fan Zones",
+   "text": "All Basel Fan Zone activations are accessible. Barfüsserplatz has a cobblestone surface; Messeplatz has artificial grass. Trams 6, 8 or 11 go to Barfüsserplatz; trams 2 or 6 go to Messeplatz. All entry routes at Messeplatz are accessible; at Barfüsserplatz, entering from the tram side is recommended.",
+   "url": "https://www.uefa.com/womenseuro/event-guide/basel/accessibility/"
+  },
+  {
+   "id": "SION-ARRIVE",
+   "venue": "Sion, Stade de Tourbillon",
+   "topic": "Getting to Stade de Tourbillon",
+   "text": "Arrive from 2 hours before kick-off. Bus line 12 runs from Sion, Gare Sud to Pâquerettes, about 900 metres from the stadium (5 to 10 minutes). Sion's buses are fully accessible. Drive only with a confirmed UEFA parking pass. Taxis are not recommended because of road closures; if you use one, ask to be dropped at Pâquerettes, Route de Chippis.",
+   "url": "https://www.uefa.com/womenseuro/event-guide/sion/accessibility"
+  },
+  {
+   "id": "SION-STADIUM",
+   "venue": "Sion, Stade de Tourbillon",
+   "topic": "Inside Stade de Tourbillon",
+   "text": "At Stade de Tourbillon, the north gate (C1-7) is accessible; use the entrance on your mobile ticket. Audio-descriptive commentary is in French through the Women's EURO app.",
+   "url": "https://www.uefa.com/womenseuro/event-guide/sion/accessibility"
+  }
+ ],
+ "event_dates": "2 to 27 July 2025",
+ "accessed": "20 December 2026"
+}

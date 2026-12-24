@@ -1,0 +1,347 @@
+{
+ "note": "FICTIONAL DEMONSTRATION DATA. These reports were invented to show how a dashboard could work. They do not describe real conditions in Basel or anywhere else.",
+ "statuses": {
+  "Reported": "Sent by a supporter, not yet checked",
+  "Validated": "Checked on site by an accessibility specialist with disabled supporters",
+  "Priority": "Agreed as a priority with the club and the city",
+  "Improved": "Fixed by the responsible owner (fictional)"
+ },
+ "reports": [
+  {
+   "id": "DEMO-001",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Tram stop Basel, St. Jakob",
+   "type": "Inaccessible stop or vehicle",
+   "status": "Validated",
+   "language": "French",
+   "matchday": "Demo matchday 1",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.61972,
+    47.53943
+   ]
+  },
+  {
+   "id": "DEMO-002",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Tram stop Basel, St. Jakob",
+   "type": "Inaccessible stop or vehicle",
+   "status": "Priority",
+   "language": "Italian",
+   "matchday": "Demo matchday 1",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.61969,
+    47.53943
+   ]
+  },
+  {
+   "id": "DEMO-003",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Tram stop Basel, St. Jakob",
+   "type": "Missing or unclear signage",
+   "status": "Reported",
+   "language": "Italian",
+   "matchday": "Demo matchday 1",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.61943,
+    47.53966
+   ]
+  },
+  {
+   "id": "DEMO-004",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Path from tram stop to Gate A",
+   "type": "Uneven or broken pavement",
+   "status": "Priority",
+   "language": "English",
+   "matchday": "Demo matchday 1",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.61977,
+    47.54055
+   ]
+  },
+  {
+   "id": "DEMO-005",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Path from tram stop to Gate A",
+   "type": "Uneven or broken pavement",
+   "status": "Validated",
+   "language": "Italian",
+   "matchday": "Demo matchday 1",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.62046,
+    47.54068
+   ]
+  },
+  {
+   "id": "DEMO-006",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Path from tram stop to Gate A",
+   "type": "Uneven or broken pavement",
+   "status": "Validated",
+   "language": "Italian",
+   "matchday": "Demo matchday 1",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.62016,
+    47.54054
+   ]
+  },
+  {
+   "id": "DEMO-007",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Path from tram stop to Gate A",
+   "type": "Missing dropped kerb",
+   "status": "Priority",
+   "language": "German",
+   "matchday": "Demo matchday 1",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.62015,
+    47.54038
+   ]
+  },
+  {
+   "id": "DEMO-008",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Path from tram stop to Gate A",
+   "type": "Temporary obstruction",
+   "status": "Improved",
+   "language": "Spanish",
+   "matchday": "Demo matchday 1",
+   "days_to_resolve": 89,
+   "lonlat": [
+    7.61979,
+    47.54049
+   ]
+  },
+  {
+   "id": "DEMO-009",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "St. Jakobs-Strasse crossing",
+   "type": "Inaccessible crossing",
+   "status": "Priority",
+   "language": "Dutch",
+   "matchday": "Demo matchday 1",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.61668,
+    47.54104
+   ]
+  },
+  {
+   "id": "DEMO-010",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "St. Jakobs-Strasse crossing",
+   "type": "Inaccessible crossing",
+   "status": "Validated",
+   "language": "German",
+   "matchday": "Demo matchday 2",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.61668,
+    47.54113
+   ]
+  },
+  {
+   "id": "DEMO-011",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "St. Jakobs-Strasse crossing",
+   "type": "Missing dropped kerb",
+   "status": "Validated",
+   "language": "Italian",
+   "matchday": "Demo matchday 1",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.6171,
+    47.541
+   ]
+  },
+  {
+   "id": "DEMO-012",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "St. Jakobs-Strasse crossing",
+   "type": "Long walking distance",
+   "status": "Reported",
+   "language": "Italian",
+   "matchday": "Demo matchday 2",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.61722,
+    47.54098
+   ]
+  },
+  {
+   "id": "DEMO-013",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Drop-off point, St. Jakobskirche",
+   "type": "Missing dropped kerb",
+   "status": "Improved",
+   "language": "Spanish",
+   "matchday": "Demo matchday 2",
+   "days_to_resolve": 58,
+   "lonlat": [
+    7.6228,
+    47.54001
+   ]
+  },
+  {
+   "id": "DEMO-014",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Drop-off point, St. Jakobskirche",
+   "type": "Missing or unclear signage",
+   "status": "Validated",
+   "language": "German",
+   "matchday": "Demo matchday 1",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.62306,
+    47.54022
+   ]
+  },
+  {
+   "id": "DEMO-015",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Drop-off point, St. Jakobskirche",
+   "type": "Temporary obstruction",
+   "status": "Reported",
+   "language": "French",
+   "matchday": "Demo matchday 3",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.62296,
+    47.54027
+   ]
+  },
+  {
+   "id": "DEMO-016",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Basel SBB station, tram platforms",
+   "type": "Broken or missing lift",
+   "status": "Validated",
+   "language": "English",
+   "matchday": "Demo matchday 1",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.58971,
+    47.5474
+   ]
+  },
+  {
+   "id": "DEMO-017",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Basel SBB station, tram platforms",
+   "type": "Broken or missing lift",
+   "status": "Improved",
+   "language": "French",
+   "matchday": "Demo matchday 1",
+   "days_to_resolve": 82,
+   "lonlat": [
+    7.58964,
+    47.54788
+   ]
+  },
+  {
+   "id": "DEMO-018",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Basel SBB station, tram platforms",
+   "type": "Missing or unclear signage",
+   "status": "Reported",
+   "language": "English",
+   "matchday": "Demo matchday 3",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.58976,
+    47.54783
+   ]
+  },
+  {
+   "id": "DEMO-019",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Fan Zone Barfüsserplatz",
+   "type": "Uneven or broken pavement",
+   "status": "Reported",
+   "language": "French",
+   "matchday": "Demo matchday 2",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.58926,
+    47.55496
+   ]
+  },
+  {
+   "id": "DEMO-020",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Fan Zone Barfüsserplatz",
+   "type": "Long walking distance",
+   "status": "Reported",
+   "language": "Italian",
+   "matchday": "Demo matchday 2",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.58876,
+    47.55466
+   ]
+  },
+  {
+   "id": "DEMO-021",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Fan Zone Barfüsserplatz",
+   "type": "Temporary obstruction",
+   "status": "Improved",
+   "language": "French",
+   "matchday": "Demo matchday 2",
+   "days_to_resolve": 109,
+   "lonlat": [
+    7.58923,
+    47.55464
+   ]
+  },
+  {
+   "id": "DEMO-022",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "St. Jakobs-Strasse crossing",
+   "type": "Inaccessible crossing",
+   "status": "Reported",
+   "language": "Dutch",
+   "matchday": "Demo matchday 2",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.61712,
+    47.5413
+   ]
+  },
+  {
+   "id": "DEMO-023",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Path from tram stop to Gate A",
+   "type": "Missing dropped kerb",
+   "status": "Reported",
+   "language": "Spanish",
+   "matchday": "Demo matchday 2",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.62027,
+    47.54083
+   ]
+  },
+  {
+   "id": "DEMO-024",
+   "venue": "Basel, St. Jakob-Park",
+   "area": "Tram stop Basel, St. Jakob",
+   "type": "Missing or unclear signage",
+   "status": "Validated",
+   "language": "French",
+   "matchday": "Demo matchday 1",
+   "days_to_resolve": null,
+   "lonlat": [
+    7.62015,
+    47.53961
+   ]
+  }
+ ]
+}
